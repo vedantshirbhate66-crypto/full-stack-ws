@@ -1,0 +1,8 @@
+ body {
+    background-image: url('background img.jpg'); 
+    background-repeat: no-repeat;
+    background-color: #c99c9c;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
